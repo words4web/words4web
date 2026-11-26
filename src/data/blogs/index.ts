@@ -15,8 +15,10 @@ import { howToReduceCostPerClickPost } from "./how-to-reduce-cost-per-click";
 import { googleAdsVsMetaAdsPost } from "./google-ads-vs-meta-ads";
 import { amazonSeoChecklistPost } from "./amazon-seo-checklist";
 import { amazonPpcManagement2026Post } from "./amazon-ppc-management-2026";
+import { amazonMarketingServicesIndiaPost } from "./amazon-marketing-services-india";
 
 export const allBlogPosts = [
+  amazonMarketingServicesIndiaPost,
   amazonPpcManagement2026Post,
   amazonSeoChecklistPost,
   keywordResearchSeoPost,
