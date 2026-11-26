@@ -13,8 +13,10 @@ import { performanceMarketing2026Post } from "./performance-marketing-2026";
 import { howToChoosePerformanceMarketingAgencyPost } from "./how-to-choose-a-performance-marketing-agency";
 import { howToReduceCostPerClickPost } from "./how-to-reduce-cost-per-click";
 import { googleAdsVsMetaAdsPost } from "./google-ads-vs-meta-ads";
+import { amazonSeoChecklistPost } from "./amazon-seo-checklist";
 
 export const allBlogPosts = [
+  amazonSeoChecklistPost,
   keywordResearchSeoPost,
   completeSeoGuidePost,
   croGuidePost,
