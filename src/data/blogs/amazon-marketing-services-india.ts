@@ -9,7 +9,7 @@ export const amazonMarketingServicesIndiaPost: BlogPostData = {
   description:
     "This is where Amazon marketing services can help your brand build a stronger presence on the marketplace. Selling online is not only about uploading products and waiting for sales.",
   author: "Words4Web",
-  date: "2026-11-26",
+  date: "2026-11-24",
   headerImage: "/blog/amazon-marketing-services-india/banner.webp",
   content: [
     {

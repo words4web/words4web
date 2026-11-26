@@ -8,7 +8,7 @@ export const amazonPpcManagement2026Post: BlogPostData = {
   description:
     "Using Amazon PPC Management can help sellers establish a clear way to increase product visibility, target the right customers, and boost conversions.",
   author: "Words4Web",
-  date: "2026-11-26",
+  date: "2026-11-16",
   headerImage:
     "/blog/amazon-ppc-management-2026/amazon-ppc-management-2026-banner.webp",
   content: [

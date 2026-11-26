@@ -9,7 +9,7 @@ export const amazonSeoChecklistPost: BlogPostData = {
   description:
     "Following an effective Amazon SEO checklist can help improve product visibility, strengthen your listing, and create a better shopping experience.",
   author: "Words4Web",
-  date: "2026-11-23",
+  date: "2026-11-08",
   headerImage: "/blog/amazon-seo-checklist/amazon-seo-checklist-banner.webp",
   content: [
     {
