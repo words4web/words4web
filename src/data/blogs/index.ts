@@ -16,8 +16,10 @@ import { googleAdsVsMetaAdsPost } from "./google-ads-vs-meta-ads";
 import { amazonSeoChecklistPost } from "./amazon-seo-checklist";
 import { amazonPpcManagement2026Post } from "./amazon-ppc-management-2026";
 import { amazonMarketingServicesIndiaPost } from "./amazon-marketing-services-india";
+import { amazonPpcNegativeKeywordsPost } from "./amazon-ppc-negative-keywords";
 
 export const allBlogPosts = [
+  amazonPpcNegativeKeywordsPost,
   amazonMarketingServicesIndiaPost,
   amazonPpcManagement2026Post,
   amazonSeoChecklistPost,
