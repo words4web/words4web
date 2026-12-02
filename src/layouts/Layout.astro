@@ -31,6 +31,13 @@ const absoluteImageURL = new URL(image, Astro.url.href).href;
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google tag (gtag.js) / GTM -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5NC26ZKG"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <link rel="icon" type="image/png" href="/logo/Words4Web-logo.png" />
     <link rel="preload" as="image" href="/logo/Words4Web-logo.png" type="image/png" fetchpriority="high" />
     <meta name="generator" content={Astro.generator} />
