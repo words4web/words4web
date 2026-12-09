@@ -7,6 +7,8 @@ export interface ServiceSection {
 export interface ServiceItem {
   title: string;
   description: string;
+  metaTitle?: string;
+  metaDescription?: string;
   image: string;
   badge?: string;
   number?: string;

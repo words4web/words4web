@@ -76,4 +76,9 @@ export const websiteDesignData: PortfolioItem[] = [
     category: "Website Design",
     image: "/website/Sartaj-Foods-Japan-Website.webp",
   },
+  {
+    id: "mayur-indian-dining-and-bar",
+    category: "Website Design",
+    image: "/website/Mayur-Indian-Dining-and-Bar.webp",
+  },
 ];

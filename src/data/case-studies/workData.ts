@@ -12,13 +12,13 @@ export const workData: WorkItem[] = [
     link: "#",
   },
   {
-    title: "Box2Box Sports",
-    subtitle: "Kickstart Your Football Journey",
+    title: "Mayur Indian Dining & Bar",
+    subtitle: "Authentic Indian Culinary Experience in Japan",
     services:
-      "Website Development + SEO + Creative Graphics + Mobile Application + Influencer Marketing",
+      "Website Development + UI/UX Design + SEO + Local Branding",
     description:
-      "Box2Box Sports wanted to build a recognizable brand identity and digital presence for their academy. We built their custom website, executed search engine optimization, and designed consistent social media graphics. Our work helped establish their brand authority online and driven a substantial lift in athlete registrations.",
-    image: "/website/box2box.webp",
+      "Mayur Indian Dining & Bar, an Indian restaurant in Japan, needed an inviting digital presence that captures the warmth of their hospitality and makes table bookings effortless. We designed and built a responsive website showcasing their menu, ambiance, and dining experience, helping drive online reservations and local visibility across Japan.",
+    image: "/website/Mayur-Indian-Dining-and-Bar.webp",
     link: "#",
   },
   {

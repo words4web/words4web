@@ -19,7 +19,7 @@ export const footerData: FooterData = {
       label: "Mobile App Development",
       href: "/mobile-app-development",
     },
-    { label: "Web Designing", href: "/web-development" },
+    { label: "Web Development", href: "/web-development" },
     {
       label: "Social Media Optimization",
       href: "/social-media-optimisation",
@@ -27,6 +27,7 @@ export const footerData: FooterData = {
     { label: "Graphic Designing", href: "/graphic-designing" },
     { label: "SEO Services", href: "/search-engine-optimization" },
     { label: "Content Writing", href: "/content-writing" },
+    { label: "Business Automation", href: "/business-automation" },
   ],
   mainOffice: {
     email: "info@words4web.com",

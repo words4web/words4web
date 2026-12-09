@@ -10,6 +10,7 @@ export const servicesData: ServiceItem[] = [
     number: "01",
     iconKey: "web",
     slug: "web-development",
+    metaTitle: "Website Development & Workflow Automation | Words4Web",
     heroTagline:
       "We design websites that bring digital spaces to life by teaming up art and artistry — visually alluring and built to convert.",
     sections: [
@@ -68,6 +69,7 @@ export const servicesData: ServiceItem[] = [
     number: "02",
     iconKey: "mobile",
     slug: "mobile-app-development",
+    metaTitle: "Mobile App Development & Workflow Automation | Words4Web",
     heroTagline:
       "Building the right app — one that users actually download, use, and pay for — is where most businesses struggle. We fix that.",
     sections: [
@@ -150,6 +152,9 @@ export const servicesData: ServiceItem[] = [
     number: "03",
     iconKey: "seo",
     slug: "search-engine-optimization",
+    metaTitle: "SEO Services Words4Web : Technical , Local & Ecommerce SEO",
+    metaDescription:
+      "Words4Web SEO services: audits, keyword research, on-page, technical and local SEO plus link building to grow organic traffic and leads. Free audit.",
     heroTagline:
       "SEO isn't just about rankings — it's about increasing your online presence, generating organic traffic, and turning visitors into customers.",
     sections: [
@@ -194,6 +199,7 @@ export const servicesData: ServiceItem[] = [
     number: "04",
     iconKey: "content",
     slug: "content-writing",
+    metaTitle: "SEO Content Writing for Websites & Blogs | Words4Web",
     heroTagline:
       "Get your website live with SEO-enabled, custom-made content crafted by human experts — never AI-generated.",
     sections: [
@@ -304,6 +310,7 @@ export const servicesData: ServiceItem[] = [
     number: "06",
     iconKey: "design",
     slug: "graphic-designing",
+    metaTitle: "Logo, Packaging & Graphic Design Services | Words4Web",
     heroTagline:
       "The right design sets your business apart. At Words4Web, we specialise in graphic design services that build impactful brand identities — not just pretty pictures.",
     sections: [
@@ -358,6 +365,7 @@ export const servicesData: ServiceItem[] = [
     number: "07",
     iconKey: "ecommerce",
     slug: "amazon-marketing-services",
+    metaTitle: "Amazon Marketing Services & PPC Management | Words4Web",
     heroTagline:
       "Turn your Amazon listings into consistent revenue drivers. Selling on Amazon today is not just about listing products — it requires a structured growth system.",
     sections: [
@@ -418,6 +426,7 @@ export const servicesData: ServiceItem[] = [
     number: "08",
     iconKey: "ads",
     slug: "paid-ads-management",
+    metaTitle: "Paid Ads Management: PPC, Google Ads & Meta Ads | Words4Web",
     heroTagline:
       "Every rupee you spend on ads should work harder. We manage Google Ads, Meta Ads, and more — with a singular focus on measurable ROI.",
     sections: [
@@ -447,6 +456,46 @@ export const servicesData: ServiceItem[] = [
       },
     ],
     ctaHeading: "Let's Make Every Ad Rupee Count",
+    ctaLabel: "Get Started",
+  },
+  {
+    title: "Business Automation & Digital Transformation",
+    description:
+      "Managing many different aspects of your business through separate tools and manual processes can cause delays. Updates, chasing, and searching can take valuable time away from your team. Words4Web brings these activities together with practical digital solutions. We look at how your business works, understand the problems you want to solve, and create systems that make work simpler.",
+    image: "/services/business_automation.webp",
+    badge: "Workflow & Systems",
+    number: "09",
+    iconKey: "automation",
+    slug: "business-automation",
+    heroTagline: "Make Everyday Business Work Easier",
+    sections: [
+      {
+        heading: "Workflow Automation",
+        body: "Reduce repetitive work and keep tasks moving. We build workflows that can assign tasks, send notifications, collect information, and manage approval steps. This helps your team spend less time on routine follow-ups and more time on important work.",
+      },
+      {
+        heading: "Project & Workforce Management",
+        body: "Keep your people and projects organised in one place. Our solutions can help you manage employees, projects, tickets, tasks, roles, and responsibilities. You can follow progress, see what needs attention, and make it easier for everyone to understand their work.",
+      },
+      {
+        heading: "Custom Software Development",
+        body: "Every business has its own way of working. If ready-made software does not meet your needs, we can develop a solution around your requirements. This may include web applications, mobile applications, or business platforms designed to support your operations.",
+      },
+      {
+        heading: "Connect Your Business Processes",
+        body: "A business often uses different tools for sales, customer service, operations, and internal communication. When these systems do not work together, information can get missed, and teams may have to repeat the same work.\n\nWe help connect the processes and tools. From improving customer management to streamlining internal tasks, our aim is to create a clear and connected way of working.",
+      },
+      {
+        heading: "A Practical Approach That Starts With Your Needs",
+        body: "We do not believe every business needs the same software. We first understand your goals, current processes, and challenges. Then we recommend a digital solution and help bring it into your daily operations.\n\nThe result is a more organised workflow, better visibility, and smoother communication between teams.",
+      },
+      {
+        heading: "Transform the Way Your Business Works",
+        body: "Whether you want to improve customer management, streamline internal operations, or connect multiple business processes, Words4Web can help you build the right digital solution. We focus on creating integrated systems that make business operations more organised, connected, and efficient.",
+      },
+    ],
+    ctaHeading:
+      "Let's simplify your business operations and move towards smarter digital transformation with Words4Web.",
     ctaLabel: "Get Started",
   },
 ];

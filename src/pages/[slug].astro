@@ -20,8 +20,8 @@ export async function getStaticPaths() {
 
 const { service } = Astro.props;
 
-const pageTitle = `${service.title} | Words4Web`;
-const pageDescription = service.description;
+const pageTitle = service.metaTitle || `${service.title} | Words4Web`;
+const pageDescription = service.metaDescription || service.description;
 ---
 
 <Layout title={pageTitle} description={pageDescription} image={service.image}>

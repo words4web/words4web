@@ -12,7 +12,7 @@ export const heroCardsData: HeroCardItem[] = [
     className: "top-[60%] left-[2%] md:left-[10%]",
   },
   {
-    title: "Web Designing",
+    title: "Web Development",
     delay: 0.6,
     className: "top-[15%] right-[5%] md:right-[15%]",
   },

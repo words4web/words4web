@@ -11,7 +11,7 @@ export const navData: NavItem[] = [
         label: "Mobile App Development",
         href: "/mobile-app-development",
       },
-      { label: "Web Designing", href: "/web-development" },
+      { label: "Web Development", href: "/web-development" },
       {
         label: "Social Media Optimization",
         href: "/social-media-optimisation",
@@ -29,6 +29,10 @@ export const navData: NavItem[] = [
       {
         label: "Paid Ads Management",
         href: "/paid-ads-management",
+      },
+      {
+        label: "Business Automation",
+        href: "/business-automation",
       },
       {
         label: "View All Services →",

@@ -159,6 +159,7 @@ export const clientMapping: Record<string, string> = {
   // Deol's Kitchen & Shelly Indian Foods
   "deols-kitchen": "Other Projects",
   "shelly-indian-foods": "Other Projects",
+  "mayur-indian-dining-and-bar": "Other Projects",
 
   // Live Constructions
   "live-constructions": "Other Projects",

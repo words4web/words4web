@@ -4,7 +4,7 @@ export const faqData: FAQItem[] = [
   {
     question: "What kind of services is Words4Web offering?",
     answer:
-      "Words4Web offers the services of web design, mobile app development, SEO, content writing, social media management, graphic designing, Amazon marketing, and paid ads management – individually or as part of an integrated approach.",
+      "Words4Web offers the services of web development, mobile app development, SEO, content writing, social media management, graphic designing, Amazon marketing, and paid ads management – individually or as part of an integrated approach.",
   },
   {
     question: "Do I have to subscribe to a particular package?",
