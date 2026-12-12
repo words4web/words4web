@@ -8,6 +8,10 @@ export const navData: NavItem[] = [
     href: "/#services",
     children: [
       {
+        label: "Business Automation",
+        href: "/business-automation",
+      },
+      {
         label: "Mobile App Development",
         href: "/mobile-app-development",
       },
@@ -29,10 +33,6 @@ export const navData: NavItem[] = [
       {
         label: "Paid Ads Management",
         href: "/paid-ads-management",
-      },
-      {
-        label: "Business Automation",
-        href: "/business-automation",
       },
       {
         label: "View All Services →",
