@@ -1,0 +1,46 @@
+<header class="sticky top-0 z-40 backdrop-blur-xl bg-[#090612]/75 border-b border-[#E5C158]/15">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+    <a href="/pyramid" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C158] rounded-lg px-2 py-1">
+      <img
+        src="/pyramid-logo.png"
+        alt="PYRAMID Logo"
+        class="w-10 h-10 object-contain drop-shadow-[0_0_12px_rgba(229,193,88,0.45)] transition-transform duration-300 group-hover:scale-110"
+      />
+      <span class="font-display text-2xl tracking-[0.18em] text-gold-purple-gradient">
+        PYRAMID
+      </span>
+    </a>
+
+    <div class="flex items-center gap-3">
+      <button
+        id="pyramid-theme-toggle"
+        type="button"
+        aria-label="Switch to light theme"
+        class="w-10 h-10 rounded-full border border-[#E5C158]/30 bg-[#140E24]/70 text-[#F7E396] hover:border-[#E5C158] flex items-center justify-center transition-all cursor-pointer"
+      >
+        <svg id="theme-icon-sun" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg id="theme-icon-moon" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+      <button
+        type="button"
+        data-prebook-trigger
+        data-category="Business Website"
+        data-plan="Gold (£35/mo)"
+        class="btn-gold-shimmer px-5 py-2.5 rounded-full font-display tracking-wider text-sm text-[#090612] font-bold shadow-[0_0_25px_rgba(229,193,88,0.35)] hover:shadow-[0_0_35px_rgba(229,193,88,0.6)] transition-all cursor-pointer"
+      >
+        PRE-BOOK NOW
+      </button>
+    </div>
+  </div>
+  <div
+    id="pyramid-scroll-progress"
+    class="absolute bottom-0 left-0 right-0 h-[2px] origin-left transition-transform duration-700 ease-out bg-gradient-to-r from-[#D4AF37] via-[#F7E396] to-[#E5C158] shadow-[0_0_8px_rgba(229,193,88,0.6)]"
+    style="transform: scaleX(0);"
+    aria-hidden="true"
+  ></div>
+</header>

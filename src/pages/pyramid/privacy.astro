@@ -1,0 +1,78 @@
+---
+import "../../index.css";
+import { CustomCursor } from "../../components/CustomCursor";
+import PyramidHeader from "../../components/pyramid/PyramidHeader.astro";
+import PyramidFooter from "../../components/pyramid/PyramidFooter.astro";
+
+const title = "Privacy & Cookie Policy | PYRAMID by Words4Web";
+const description = "UK GDPR Privacy Policy and Cookie Policy for PYRAMID Website Subscription Platform.";
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" href="/pyramid-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.cdnfonts.com/css/norwester" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Droid+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-[#090612] text-[#F5F2FA] antialiased selection:bg-[#7C2AE8] selection:text-[#F7E396] overflow-x-hidden">
+    <CustomCursor client:load />
+    <PyramidHeader />
+
+    <main class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+      <div class="space-y-3">
+        <a href="/pyramid" class="inline-flex items-center gap-2 text-xs font-display tracking-widest text-[#E5C158] hover:underline">
+          ← BACK TO PYRAMID
+        </a>
+        <h1 class="font-display text-4xl sm:text-5xl tracking-wider text-gold-purple-gradient">
+          PRIVACY &amp; COOKIE POLICY
+        </h1>
+        <p class="font-serif text-sm text-[#B5A9D1]">
+          PYRAMID Website Subscription Platform (United Kingdom) • Last updated: December 2026
+        </p>
+      </div>
+
+      <div class="space-y-8 font-serif text-sm sm:text-base text-[#CFC6E3] leading-relaxed">
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">1. UK GDPR &amp; DATA PROTECTION</h2>
+          <p>
+            PYRAMID (operated by Words4Web) processes personal and business data in accordance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018. We collect only the information required to manage pre-bookings, onboarding, website delivery, hosting, and ongoing technical support.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">2. INFORMATION WE COLLECT</h2>
+          <p>
+            When you pre-book a plan or subscribe, we may collect your name, business name, work email address, selected website category/tier, and project scope details. Payment processing is handled securely through our UK payment gateway partners; we do not store raw card details on our servers.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">3. CUSTOMER CONTENT &amp; DATA EXPORT</h2>
+          <p>
+            All customer-owned content, product catalogs, and personal data remain yours. Upon request or at the end of your subscription, we provide a reasonable process to export your website content and product data in accordance with your subscription agreement and applicable UK law.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">4. COOKIES &amp; PREFERENCES</h2>
+          <p>
+            We use essential browser storage (such as saving your dark/light theme preference) to keep the site functional. Analytics or marketing cookies, where used, are subject to your consent.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <PyramidFooter />
+  </body>
+</html>

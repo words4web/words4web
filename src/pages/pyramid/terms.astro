@@ -1,0 +1,78 @@
+---
+import "../../index.css";
+import { CustomCursor } from "../../components/CustomCursor";
+import PyramidHeader from "../../components/pyramid/PyramidHeader.astro";
+import PyramidFooter from "../../components/pyramid/PyramidFooter.astro";
+
+const title = "Terms & Conditions | PYRAMID by Words4Web";
+const description = "Subscription Terms, 12-Month Minimum Contract, Cancellation & Exit Policy for PYRAMID.";
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" href="/pyramid-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.cdnfonts.com/css/norwester" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Droid+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-[#090612] text-[#F5F2FA] antialiased selection:bg-[#7C2AE8] selection:text-[#F7E396] overflow-x-hidden">
+    <CustomCursor client:load />
+    <PyramidHeader />
+
+    <main class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+      <div class="space-y-3">
+        <a href="/pyramid" class="inline-flex items-center gap-2 text-xs font-display tracking-widest text-[#E5C158] hover:underline">
+          ← BACK TO PYRAMID
+        </a>
+        <h1 class="font-display text-4xl sm:text-5xl tracking-wider text-gold-purple-gradient">
+          TERMS &amp; CONDITIONS
+        </h1>
+        <p class="font-serif text-sm text-[#B5A9D1]">
+          PYRAMID Website Subscription Platform (United Kingdom) • Last updated: December 2026
+        </p>
+      </div>
+
+      <div class="space-y-8 font-serif text-sm sm:text-base text-[#CFC6E3] leading-relaxed">
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">1. 12-MONTH MINIMUM CONTRACT</h2>
+          <p>
+            Every PYRAMID website subscription requires a minimum contract duration of <strong class="text-white">12 months</strong> from the agreed service commencement date, subject to applicable UK statutory cooling-off and consumer cancellation rights.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">2. SETUP FEE &amp; MONTHLY BILLING</h2>
+          <p>
+            A one-time setup fee (e.g., £99 or £150 depending on the selected tier) and/or onboarding advance is payable upon registration before development begins. Monthly subscription fees are payable in advance on the agreed billing date. Additional features outside the agreed scope are quoted separately.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">3. CANCELLATION, EXIT &amp; DATA EXPORT</h2>
+          <p>
+            Renewal, notice periods, and any applicable early-termination obligations are clearly stated in your signed subscription agreement. Upon termination and settlement of outstanding invoices, hosting and maintenance end after the notice period, and you are provided a reasonable process to export your website content and product data.
+          </p>
+        </section>
+
+        <section class="space-y-2">
+          <h2 class="font-display text-xl tracking-wider text-[#F7E396]">4. DOMAIN &amp; INTELLECTUAL PROPERTY</h2>
+          <p>
+            Domain registration, ownership, and transfer responsibilities are documented in your agreement. Pre-built templates, source code, and design assets are licensed for use during your active subscription unless otherwise agreed in writing.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <PyramidFooter />
+  </body>
+</html>

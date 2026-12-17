@@ -5,6 +5,9 @@ import { CustomCursor } from "../components/CustomCursor";
 import { ScrollProgress } from "../components/ScrollProgress";
 import { Navbar } from "../components/Navbar";
 import { Hero } from "../components/Hero";
+import { PyramidComingSoon } from "../components/PyramidComingSoon";
+import { PyramidComingSoonHighlight } from "../components/PyramidComingSoonHighlight";
+import { PyramidFloatingTeaser } from "../components/PyramidFloatingTeaser";
 import { StatsBar } from "../components/StatsBar";
 import { WhoWeAre } from "../components/WhoWeAre";
 import { Ticker } from "../components/Ticker";
@@ -33,8 +36,11 @@ import { Footer } from "../components/Footer";
   <div
     class="relative w-full min-h-screen selection:bg-[var(--primary)] selection:text-white">
     <Navbar client:load />
+    <PyramidFloatingTeaser client:load />
     <main>
       <Hero client:load />
+      <PyramidComingSoon client:load />
+      <PyramidComingSoonHighlight client:visible />
       <StatsBar client:visible />
       <WhoWeAre client:visible />
       <Ticker client:visible />
