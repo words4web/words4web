@@ -19,8 +19,10 @@ import { amazonMarketingServicesIndiaPost } from "./amazon-marketing-services-in
 import { amazonPpcNegativeKeywordsPost } from "./amazon-ppc-negative-keywords";
 import { amazonPpcReportingTemplatePost } from "./amazon-ppc-reporting-template";
 import { graphicDesignServicesSmallBusinessesPost } from "./graphic-design-services-small-businesses";
+import { logoDesignServicesForStartupsPost } from "./logo-design-services-for-startups";
 
 export const allBlogPosts = [
+  logoDesignServicesForStartupsPost,
   graphicDesignServicesSmallBusinessesPost,
   amazonPpcReportingTemplatePost,
   amazonPpcNegativeKeywordsPost,
