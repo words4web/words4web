@@ -5,6 +5,7 @@ import { CustomCursor } from "../components/CustomCursor";
 import { ScrollProgress } from "../components/ScrollProgress";
 import { Navbar } from "../components/Navbar";
 import { Hero } from "../components/Hero";
+import { PyramidComingSoonHighlight } from "../components/PyramidComingSoonHighlight";
 import { StatsBar } from "../components/StatsBar";
 import { WhoWeAre } from "../components/WhoWeAre";
 import { Ticker } from "../components/Ticker";
@@ -35,6 +36,7 @@ import { Footer } from "../components/Footer";
     <Navbar client:load />
     <main>
       <Hero client:load />
+      <PyramidComingSoonHighlight client:visible />
       <StatsBar client:visible />
       <WhoWeAre client:visible />
       <Ticker client:visible />
