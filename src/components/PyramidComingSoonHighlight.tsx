@@ -37,7 +37,7 @@ export function PyramidComingSoonHighlight() {
       id="pyramid-coming-soon"
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setMousePos({ x: -500, y: -500 })}
-      className="relative w-full min-h-0 md:min-h-[460px] flex items-center overflow-hidden bg-[#E5C158] dark:bg-gradient-to-b dark:from-[#090612] dark:via-[#140D26] dark:to-[#090612] py-12 sm:py-16 md:py-20 border-t border-[#8F6800]/30 dark:border-[#E5C158]/20 transition-colors duration-300">
+      className="relative w-full min-h-0 md:min-h-[460px] flex items-center overflow-hidden bg-gradient-to-br from-[#5b21b6] via-[#5b21b6]/80 to-[#c69c3a]/90 dark:bg-gradient-to-b dark:from-[#090612] dark:via-[#140D26] dark:to-[#090612] py-12 sm:py-16 md:py-20 border-t border-[#c69c3a]/50 dark:border-[#E5C158]/20 transition-colors duration-300">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 hidden lg:block transition-opacity duration-300"
@@ -108,9 +108,9 @@ export function PyramidComingSoonHighlight() {
                 damping: 16,
                 delay: 0.08,
               }}
-              className="mt-6 font-display text-4xl sm:text-5xl md:text-6xl xl:text-7xl 2xl:text-8xl font-extrabold tracking-tight leading-[1.05] text-[#1A102B] dark:text-white">
+              className="mt-6 font-display text-4xl sm:text-5xl md:text-6xl xl:text-7xl 2xl:text-8xl font-extrabold tracking-tight leading-[1.05] text-white">
               Countdown to{" "}
-              <span className="inline-block bg-gradient-to-r from-[#5A189A] via-[#7C2AE8] to-[#3C096C] dark:from-[#F7E396] dark:via-[#D4AF37] dark:to-[#9D4EDD] bg-clip-text text-transparent dark:drop-shadow-[0_0_35px_rgba(229,193,88,0.45)] hover:scale-[1.03] transition-transform duration-300">
+              <span className="inline-block bg-gradient-to-r from-[#F7E396] via-[#c69c3a] to-[#FFF1C9] dark:from-[#F7E396] dark:via-[#D4AF37] dark:to-[#9D4EDD] bg-clip-text text-transparent drop-shadow-[0_0_24px_rgba(198,156,58,0.45)] dark:drop-shadow-[0_0_35px_rgba(229,193,88,0.45)] hover:scale-[1.03] transition-transform duration-300">
                 Pyramid
               </span>
             </motion.h2>
@@ -125,7 +125,7 @@ export function PyramidComingSoonHighlight() {
                 damping: 16,
                 delay: 0.16,
               }}
-              className="mt-5 sm:mt-6 max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg md:text-xl font-normal dark:font-light leading-relaxed text-[#241638] dark:text-[#CFC6E3]">
+              className="mt-5 sm:mt-6 max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg md:text-xl font-normal dark:font-light leading-relaxed text-white/90 dark:text-[#CFC6E3]">
               A faster, streamlined way to launch your business online.
             </motion.p>
 
@@ -180,7 +180,7 @@ export function PyramidComingSoonHighlight() {
               delay: 0.15,
             }}
             className="lg:col-span-5 flex justify-center lg:justify-end py-4 sm:py-6">
-            <HourglassOrbital />
+            <HourglassOrbital textClassName="fill-[#FFF1C9] dark:fill-[#F7E396]" />
           </motion.div>
         </div>
       </div>
