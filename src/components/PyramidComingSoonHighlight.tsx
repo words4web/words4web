@@ -108,10 +108,10 @@ export function PyramidComingSoonHighlight() {
                 damping: 16,
                 delay: 0.08,
               }}
-              className="mt-6 font-display text-4xl sm:text-5xl md:text-6xl xl:text-7xl 2xl:text-8xl font-extrabold tracking-tight leading-[1.05] text-white">
-              Countdown to{" "}
+              className="mt-6 font-display text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.08] text-white">
+              Your Idea, Live in 72 Hours.{" "}
               <span className="inline-block bg-gradient-to-r from-[#F7E396] via-[#c69c3a] to-[#FFF1C9] dark:from-[#F7E396] dark:via-[#D4AF37] dark:to-[#9D4EDD] bg-clip-text text-transparent drop-shadow-[0_0_24px_rgba(198,156,58,0.45)] dark:drop-shadow-[0_0_35px_rgba(229,193,88,0.45)] hover:scale-[1.03] transition-transform duration-300">
-                Pyramid
+                No Tech Stress
               </span>
             </motion.h2>
 
@@ -151,9 +151,9 @@ export function PyramidComingSoonHighlight() {
               </div>
               <div className="relative z-10 w-full sm:w-auto grid grid-cols-3 sm:inline-flex sm:flex-row sm:items-center divide-x divide-[#7C2AE8]/15 dark:divide-[#E5C158]/20 rounded-[14px] sm:rounded-full bg-white/95 dark:bg-[#140D26]/95 backdrop-blur-md overflow-hidden">
                 {[
-                  { icon: Rocket, label: "72-Hour Launch" },
-                  { icon: Cloud, label: "Free Hosting" },
-                  { icon: LayoutTemplate, label: "Multiple Templates" },
+                  { icon: Rocket, label: "Early Bird Pricing" },
+                  { icon: LayoutTemplate, label: "Ready-to-Use Templates" },
+                  { icon: Cloud, label: "Hosting’s On Us." },
                 ].map(({ icon: Icon, label }) => (
                   <div
                     key={label}
@@ -166,6 +166,25 @@ export function PyramidComingSoonHighlight() {
                 ))}
               </div>
             </motion.div>
+
+            <motion.a
+              href="#contact"
+              initial={{ opacity: 0, x: -24 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: false, amount: 0.2 }}
+              transition={{
+                type: "spring",
+                stiffness: 110,
+                damping: 16,
+                delay: 0.3,
+              }}
+              className="mt-7 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#F7E396] via-[#E5C158] to-[#c69c3a] px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-[#1A102B] shadow-[0_10px_30px_rgba(198,156,58,0.35)] hover:scale-[1.04] hover:shadow-[0_14px_38px_rgba(229,193,88,0.5)] active:scale-[0.98] transition-all duration-150">
+              Grab Early Access →
+            </motion.a>
+
+            <p className="mt-3 text-xs sm:text-sm font-semibold tracking-wide text-[#FFF1C9] dark:text-[#F7E396]/90">
+              Prelaunch Offer Starts — 10th of January 2027
+            </p>
           </div>
 
           <motion.div
