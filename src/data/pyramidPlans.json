@@ -1,0 +1,214 @@
+{
+  "currency": "£",
+  "categories": [
+    {
+      "id": "business",
+      "tabLabel": "BUSINESS",
+      "triggerCategory": "Business Website (Website A)",
+      "plans": [
+        {
+          "variant": "silver",
+          "name": "SILVER",
+          "price": 25,
+          "term": "12-month term",
+          "setupFee": 99,
+          "badge": "COMING SOON",
+          "description": "Essential 5-page business website using our ready-made templates.",
+          "features": [
+            { "label": "Up to 5 responsive pages", "included": true },
+            { "label": "FREE Hosting", "included": true },
+            { "label": "Basic SEO setup with content", "included": true },
+            {
+              "label": "Contact form & Google Maps integration",
+              "included": true
+            },
+            {
+              "label": "Email & ticket support • 1 revision round",
+              "included": true
+            },
+            { "label": "Priority call & ticket support", "included": false },
+            { "label": "Weekly & monthly growth insights", "included": false }
+          ],
+          "buttonLabel": "PRE-BOOK SILVER",
+          "triggerPlan": "Silver (£25/mo)"
+        },
+        {
+          "variant": "gold",
+          "name": "GOLD",
+          "price": 35,
+          "term": "12-month term",
+          "setupFee": 99,
+          "badge": "MOST POPULAR",
+          "description": "Built for growing UK businesses needing priority support and monthly performance reports.",
+          "features": [
+            { "label": "Everything in Silver", "included": true },
+            { "label": "Priority call & ticket support", "included": true },
+            { "label": "Weekly performance reports", "included": true },
+            {
+              "label": "Website growth insights & monthly updates",
+              "included": true
+            },
+            { "label": "2 rounds of revisions", "included": true }
+          ],
+          "buttonLabel": "PRE-BOOK GOLD",
+          "triggerPlan": "Gold (£35/mo)"
+        },
+        {
+          "variant": "platinum",
+          "name": "PLATINUM",
+          "price": 45,
+          "term": "12-month term",
+          "setupFee": 150,
+          "badge": "COMING SOON",
+          "description": "Full-service package with backend maintenance, weekly insights, and priority assistance.",
+          "features": [
+            { "label": "Everything in Silver & Gold", "included": true },
+            { "label": "Full backend maintenance", "included": true },
+            { "label": "Weekly & monthly growth insights", "included": true },
+            {
+              "label": "24/7 support (scoped) & priority assistance",
+              "included": true
+            },
+            { "label": "Defined emergency support", "included": true },
+            { "label": "Up to 4 rounds of revisions", "included": true }
+          ],
+          "buttonLabel": "PRE-BOOK PLATINUM",
+          "triggerPlan": "Platinum (£45/mo)"
+        }
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "tabLabel": "E-COMMERCE",
+      "triggerCategory": "E-commerce Website (Website B)",
+      "plans": [
+        {
+          "variant": "silver",
+          "name": "SILVER STORE",
+          "price": 45,
+          "term": "12-month term • Up to 100 products",
+          "setupFee": 99,
+          "badge": "COMING SOON",
+          "description": "Launch your online store fast with cart, payments, and inventory management.",
+          "features": [
+            { "label": "Product listings & categories", "included": true },
+            {
+              "label": "Shopping cart & payment integration",
+              "included": true
+            },
+            { "label": "Inventory & order management", "included": true },
+            { "label": "FREE Hosting", "included": true }
+          ],
+          "buttonLabel": "PRE-BOOK SILVER STORE",
+          "triggerPlan": "Silver Store (£45/mo)"
+        },
+        {
+          "variant": "gold",
+          "name": "GOLD STORE",
+          "price": 55,
+          "term": "12-month term • Up to 500 products",
+          "setupFee": 99,
+          "badge": "BEST VALUE",
+          "description": "Scale your catalog with priority support and monthly store growth insights.",
+          "features": [
+            { "label": "Everything in Silver Store", "included": true },
+            { "label": "Expanded 500-product catalog", "included": true },
+            { "label": "Priority call & ticket support", "included": true },
+            { "label": "Monthly store growth insights", "included": true }
+          ],
+          "buttonLabel": "PRE-BOOK GOLD STORE",
+          "triggerPlan": "Gold Store (£55/mo)"
+        },
+        {
+          "variant": "platinum",
+          "name": "PLATINUM STORE",
+          "price": 65,
+          "term": "12-month term • Up to 2,000 products",
+          "setupFee": 150,
+          "badge": "COMING SOON",
+          "description": "High-capacity e-commerce with premium templates and full backend maintenance.",
+          "features": [
+            { "label": "Premium template selection", "included": true },
+            { "label": "Up to 2,000 products", "included": true },
+            {
+              "label": "Backend maintenance & weekly insights",
+              "included": true
+            },
+            {
+              "label": "24/7 support (scoped) & priority assistance",
+              "included": true
+            }
+          ],
+          "buttonLabel": "PRE-BOOK PLATINUM STORE",
+          "triggerPlan": "Platinum Store (£65/mo)"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "tabLabel": "PORTFOLIO",
+      "triggerCategory": "Portfolio Website (Website C)",
+      "plans": [
+        {
+          "variant": "silver",
+          "name": "SILVER",
+          "price": 19,
+          "term": "12-month term",
+          "setupFee": 99,
+          "badge": "COMING SOON",
+          "description": "Clean personal or studio profile with essential work showcase pages.",
+          "features": [
+            { "label": "Personal or company profile", "included": true },
+            { "label": "Work showcase & contact details", "included": true },
+            { "label": "FREE Hosting", "included": true },
+            { "label": "Interactive case study pages", "included": false }
+          ],
+          "buttonLabel": "PRE-BOOK SILVER",
+          "triggerPlan": "Silver (£19/mo)"
+        },
+        {
+          "variant": "gold",
+          "name": "GOLD",
+          "price": 29,
+          "term": "12-month term",
+          "setupFee": 99,
+          "badge": "MOST POPULAR",
+          "description": "Ideal for creatives & consultants with interactive project pages and testimonials.",
+          "features": [
+            { "label": "Everything in Silver", "included": true },
+            {
+              "label": "Interactive project & case study pages",
+              "included": true
+            },
+            {
+              "label": "Client testimonials & priority support",
+              "included": true
+            }
+          ],
+          "buttonLabel": "PRE-BOOK GOLD",
+          "triggerPlan": "Gold (£29/mo)"
+        },
+        {
+          "variant": "platinum",
+          "name": "PLATINUM",
+          "price": 39,
+          "term": "12-month term",
+          "setupFee": 150,
+          "badge": "COMING SOON",
+          "description": "Flagship portfolio with bespoke motion, custom layouts, and full maintenance.",
+          "features": [
+            { "label": "Everything in Silver & Gold", "included": true },
+            { "label": "Bespoke motion & premium layouts", "included": true },
+            { "label": "Full backend maintenance", "included": true },
+            {
+              "label": "24/7 support (scoped) & priority assistance",
+              "included": true
+            }
+          ],
+          "buttonLabel": "PRE-BOOK PLATINUM",
+          "triggerPlan": "Platinum (£39/mo)"
+        }
+      ]
+    }
+  ]
+}

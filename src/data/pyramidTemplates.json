@@ -1,0 +1,197 @@
+{
+  "currency": "£",
+  "totalTemplates": 45,
+  "categories": [
+    {
+      "id": "business",
+      "name": "Business",
+      "shortLabel": "Business",
+      "tagline": "Built for UK small businesses, agencies, and service providers.",
+      "coreFeatures": [
+        "Home, About Us & Services pages",
+        "Contact form & enquiry management",
+        "Google Maps integration",
+        "Mobile-responsive layout"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "shortLabel": "E-commerce",
+      "tagline": "Ready-made online stores designed to convert shoppers into buyers.",
+      "coreFeatures": [
+        "Product listings & categories",
+        "Shopping cart & payment integration",
+        "Inventory management",
+        "Order management"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "shortLabel": "Portfolio",
+      "tagline": "Showcase your work, case studies, and personal or studio brand.",
+      "coreFeatures": [
+        "Personal or company profile",
+        "Work showcase & project pages",
+        "Testimonials & contact details",
+        "Social media integration"
+      ]
+    }
+  ],
+  "tiers": [
+    {
+      "id": "basic",
+      "name": "Basic",
+      "price": 100,
+      "badge": "5 Templates",
+      "tagline": "Clean, fast-loading foundation to get your business online quickly.",
+      "highlights": [
+        "Clean standard layout & grid structure",
+        "Up to 5 core responsive pages",
+        "Brand colors, logo & copy setup",
+        "Basic on-page SEO & contact form"
+      ],
+      "templates": {
+        "business": [
+          {
+            "code": "B-T1",
+            "name": "Apex Starter",
+            "style": "Minimal Corporate"
+          },
+          { "code": "B-T2", "name": "CleanDesk", "style": "Modern Service" },
+          { "code": "B-T3", "name": "Northgate", "style": "Local Business" },
+          { "code": "B-T4", "name": "Foundry One", "style": "Crisp Agency" },
+          { "code": "B-T5", "name": "Verve Lite", "style": "Light Editorial" }
+        ],
+        "ecommerce": [
+          { "code": "E-T1", "name": "CartLite", "style": "Clean Storefront" },
+          { "code": "E-T2", "name": "ShelfOne", "style": "Minimal Catalogue" },
+          { "code": "E-T3", "name": "DailyGoods", "style": "Bright Retail" },
+          { "code": "E-T4", "name": "Kiosk", "style": "Compact Shop" },
+          { "code": "E-T5", "name": "MarketBasic", "style": "Grid Essentials" }
+        ],
+        "portfolio": [
+          { "code": "P-T1", "name": "Folio Lite", "style": "Simple Showcase" },
+          { "code": "P-T2", "name": "FrameOne", "style": "Visual Grid" },
+          { "code": "P-T3", "name": "MonoCard", "style": "Minimal Profile" },
+          { "code": "P-T4", "name": "Canvas", "style": "Creative Resume" },
+          { "code": "P-T5", "name": "StudioBase", "style": "Clean Works" }
+        ]
+      }
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "price": 130,
+      "badge": "Most Popular",
+      "featured": true,
+      "tagline": "Elevated visual polish, richer sections, and smoother animations.",
+      "highlights": [
+        "Everything in Basic, plus:",
+        "Custom hero motion & scroll animations",
+        "Up to 10 tailored pages & extra sections",
+        "Enhanced SEO, speed tuning & analytics"
+      ],
+      "templates": {
+        "business": [
+          { "code": "B-P1", "name": "Sovereign", "style": "Executive Dark" },
+          { "code": "B-P2", "name": "Meridian", "style": "Dynamic Agency" },
+          { "code": "B-P3", "name": "Vantage Pro", "style": "Bold Consulting" },
+          {
+            "code": "B-P4",
+            "name": "Pulse Studio",
+            "style": "Interactive Modern"
+          },
+          { "code": "B-P5", "name": "Aurora", "style": "Glassmorphic Brand" }
+        ],
+        "ecommerce": [
+          { "code": "E-P1", "name": "LuxeMart", "style": "Boutique Fashion" },
+          { "code": "E-P2", "name": "CraftCo", "style": "Artisan Editorial" },
+          {
+            "code": "E-P3",
+            "name": "SwiftShop",
+            "style": "Conversion Focused"
+          },
+          {
+            "code": "E-P4",
+            "name": "Velvet Cart",
+            "style": "Premium Lifestyle"
+          },
+          { "code": "E-P5", "name": "NovaStore", "style": "Tech Retail" }
+        ],
+        "portfolio": [
+          {
+            "code": "P-P1",
+            "name": "Aura Folio",
+            "style": "Case Study Driven"
+          },
+          { "code": "P-P2", "name": "MotionReel", "style": "Interactive Grid" },
+          { "code": "P-P3", "name": "Obsidian", "style": "Dark Designer" },
+          { "code": "P-P4", "name": "Chroma", "style": "Bold Creative" },
+          { "code": "P-P5", "name": "Atelier", "style": "Editorial Studio" }
+        ]
+      }
+    },
+    {
+      "id": "premiumPlus",
+      "name": "Premium Plus",
+      "price": 150,
+      "badge": "Best Value",
+      "tagline": "Flagship design with bespoke interactions, rich layouts & max polish.",
+      "highlights": [
+        "Everything in Premium, plus:",
+        "Bespoke interactive components & micro-FX",
+        "Up to 20 pages & custom conversion funnels",
+        "Advanced SEO schema & performance audit"
+      ],
+      "templates": {
+        "business": [
+          {
+            "code": "B-PP1",
+            "name": "Monarch",
+            "style": "Flagship Enterprise"
+          },
+          { "code": "B-PP2", "name": "Zenith", "style": "3D & Motion Rich" },
+          {
+            "code": "B-PP3",
+            "name": "Obsidian X",
+            "style": "High-Impact SaaS"
+          },
+          { "code": "B-PP4", "name": "Valour", "style": "Luxury Advisory" },
+          { "code": "B-PP5", "name": "Aether", "style": "Interactive Story" }
+        ],
+        "ecommerce": [
+          { "code": "E-PP1", "name": "CrownStore", "style": "Flagship Retail" },
+          { "code": "E-PP2", "name": "Prism Luxe", "style": "Lookbook Store" },
+          { "code": "E-PP3", "name": "HyperCart", "style": "High-Volume Pro" },
+          {
+            "code": "E-PP4",
+            "name": "Noir Boutique",
+            "style": "Editorial Luxury"
+          },
+          { "code": "E-PP5", "name": "Apex Market", "style": "Multi-Category" }
+        ],
+        "portfolio": [
+          {
+            "code": "P-PP1",
+            "name": "Signature",
+            "style": "Award-Style Folio"
+          },
+          { "code": "P-PP2", "name": "Prism X", "style": "Immersive Motion" },
+          {
+            "code": "P-PP3",
+            "name": "Director",
+            "style": "Cinematic Showcase"
+          },
+          { "code": "P-PP4", "name": "Kinetix", "style": "Interactive Lab" },
+          {
+            "code": "P-PP5",
+            "name": "Gallery Pro",
+            "style": "Full Case Studies"
+          }
+        ]
+      }
+    }
+  ]
+}

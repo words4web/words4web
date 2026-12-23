@@ -38,3 +38,4 @@ Thumbs.db
 .eslintcache
 .cache/
 docs
+*.docx

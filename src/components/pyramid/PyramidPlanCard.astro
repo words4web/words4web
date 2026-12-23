@@ -1,0 +1,125 @@
+---
+interface Feature {
+  label: string;
+  included: boolean;
+}
+
+interface Props {
+  currency: string;
+  triggerCategory: string;
+  plan: {
+    variant: "silver" | "gold" | "platinum";
+    name: string;
+    price: number;
+    term: string;
+    setupFee: number;
+    badge: string;
+    description: string;
+    features: Feature[];
+    buttonLabel: string;
+    triggerPlan: string;
+  };
+}
+
+const { currency, triggerCategory, plan } = Astro.props;
+const isGold = plan.variant === "gold";
+const isPlatinum = plan.variant === "platinum";
+
+const articleClass = isGold
+  ? "relative flex flex-col rounded-3xl bg-gradient-to-b from-[#1E1338] to-[#110B20] border-2 border-[#E5C158] p-7 sm:p-8 shadow-[0_0_50px_rgba(229,193,88,0.18)] transition-all duration-300 hover:-translate-y-1.5"
+  : "relative flex flex-col rounded-3xl bg-[#120C21]/90 border border-[#9D4EDD]/30 p-7 sm:p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-[#E5C158]/50";
+
+const badgeWrapClass = isGold
+  ? "absolute top-0 right-0 px-4 py-1.5 rounded-bl-2xl rounded-tr-[1.35rem] bg-[#E5C158] flex items-center gap-2"
+  : "absolute top-0 right-0 px-4 py-1.5 rounded-bl-2xl rounded-tr-3xl bg-[#1A1230] border-b border-l border-[#9D4EDD]/30 flex items-center gap-2";
+
+const badgeTextClass = isGold
+  ? "text-[11px] font-display tracking-widest text-[#090612] font-bold"
+  : isPlatinum
+    ? "text-[11px] font-display tracking-widest text-[#D8B4FE]"
+    : "text-[11px] font-display tracking-widest text-[#D6CEE8]";
+
+const badgeDotClass = isGold
+  ? "w-2 h-2 rounded-full bg-[#090612]"
+  : isPlatinum
+    ? "w-2 h-2 rounded-full bg-[#E5C158]"
+    : "w-2 h-2 rounded-full bg-[#9D4EDD]";
+
+const titleClass = isGold
+  ? "font-display text-2xl tracking-widest text-[#F7E396] mt-2"
+  : isPlatinum
+    ? "font-display text-2xl tracking-widest text-[#D8B4FE] mt-2"
+    : "font-display text-2xl tracking-widest text-[#E2E8F0] mt-2";
+
+const setupClass = isGold
+  ? "mt-3 inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-xl bg-[#E5C158]/20 border border-[#E5C158]/60 text-xs font-display tracking-wider text-[#F7E396]"
+  : isPlatinum
+    ? "mt-3 inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-xl bg-[#9D4EDD]/15 border border-[#9D4EDD]/45 text-xs font-display tracking-wider text-[#D8B4FE]"
+    : "mt-3 inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-xl bg-[#E5C158]/10 border border-[#E5C158]/35 text-xs font-display tracking-wider text-[#F7E396]";
+
+const buttonClass = isGold
+  ? "btn-gold-shimmer w-full py-3.5 rounded-full font-display tracking-widest text-sm text-[#090612] font-bold shadow-[0_0_25px_rgba(229,193,88,0.4)] cursor-pointer"
+  : isPlatinum
+    ? "w-full py-3.5 rounded-full font-display tracking-widest text-sm border border-[#9D4EDD]/60 text-[#E9D5FF] hover:bg-[#7C2AE8] hover:text-white transition-all cursor-pointer"
+    : "w-full py-3.5 rounded-full font-display tracking-widest text-sm border border-[#E5C158]/50 text-[#F7E396] hover:bg-[#E5C158] hover:text-[#090612] transition-all cursor-pointer";
+---
+
+<article class={articleClass}>
+  <div class={badgeWrapClass}>
+    <span class={badgeTextClass}>{plan.badge}</span>
+    <span class={badgeDotClass}></span>
+  </div>
+
+  <h3 class={titleClass}>{plan.name}</h3>
+  <div class="flex items-center gap-3 mt-4">
+    <span class="font-display text-5xl text-[#F7E396]">{currency}{plan.price}</span>
+    <div class={`text-xs font-serif leading-snug ${isGold ? "text-[#D6CEE8]" : "text-[#B5A9D1]"}`}>
+      <div>/ month (GBP)</div>
+      <div>{plan.term}</div>
+    </div>
+  </div>
+  <div class={setupClass}>
+    <span>+ {currency}{plan.setupFee} ONE-TIME SETUP</span>
+  </div>
+  <p class={`text-xs sm:text-sm font-serif mt-4 leading-relaxed ${isGold ? "text-[#D6CEE8]" : "text-[#B5A9D1]"}`}>
+    {plan.description}
+  </p>
+
+  <div class={`my-6 border-t border-dotted ${isGold ? "border-[#E5C158]/35" : "border-[#E5C158]/25"}`}></div>
+
+  <ul class="space-y-3 text-sm mb-8 flex-1">
+    {plan.features.map((feat) =>
+      feat.included ? (
+        <li class={`flex items-center gap-3 ${isGold ? "text-white" : "text-[#E2E8F0]"}`}>
+          <span
+            class={`w-5 h-5 rounded-full flex items-center justify-center text-xs shrink-0 ${
+              isGold
+                ? "bg-[#E5C158] text-[#090612] font-bold"
+                : "bg-[#E5C158]/20 text-[#F7E396]"
+            }`}
+          >
+            ✓
+          </span>
+          {feat.label}
+        </li>
+      ) : (
+        <li class="flex items-center gap-3 text-[#6E638A]">
+          <span class="w-5 h-5 rounded-full bg-white/5 text-[#6E638A] flex items-center justify-center text-xs shrink-0">
+            ✕
+          </span>
+          {feat.label}
+        </li>
+      )
+    )}
+  </ul>
+
+  <button
+    type="button"
+    data-prebook-trigger
+    data-category={triggerCategory}
+    data-plan={plan.triggerPlan}
+    class={buttonClass}
+  >
+    {plan.buttonLabel}
+  </button>
+</article>

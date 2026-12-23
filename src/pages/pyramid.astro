@@ -3,6 +3,7 @@ import "../index.css";
 import { CustomCursor } from "../components/CustomCursor";
 import PyramidHeader from "../components/pyramid/PyramidHeader.astro";
 import PyramidHero from "../components/pyramid/PyramidHero.astro";
+import { PyramidTemplates } from "../components/pyramid/PyramidTemplates";
 import PyramidPlans from "../components/pyramid/PyramidPlans.astro";
 import PyramidOnboarding from "../components/pyramid/PyramidOnboarding.astro";
 import PyramidFooter from "../components/pyramid/PyramidFooter.astro";
@@ -43,6 +44,7 @@ const description =
 
     <main class="relative z-10">
       <PyramidHero />
+      <PyramidTemplates client:visible />
       <PyramidPlans />
       <PyramidOnboarding />
     </main>
