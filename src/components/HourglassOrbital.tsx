@@ -1,6 +1,10 @@
 import { motion } from "framer-motion";
 
-export function HourglassOrbital() {
+export function HourglassOrbital({
+  textClassName = "fill-[#5A189A] dark:fill-[#F7E396]",
+}: {
+  textClassName?: string;
+}) {
   return (
     <div className="relative flex items-center justify-center shrink-0 w-[280px] h-[280px] sm:w-[360px] sm:h-[360px] md:w-[440px] md:h-[440px] lg:w-[400px] lg:h-[400px] xl:w-[500px] xl:h-[500px]">
       <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center">
@@ -19,7 +23,7 @@ export function HourglassOrbital() {
           <text
             textLength="1095"
             lengthAdjust="spacing"
-            className="fill-[#5A189A] dark:fill-[#F7E396] text-[20px] font-black uppercase">
+            className={`${textClassName} text-[20px] font-black uppercase`}>
             <textPath href="#hourglass-circle-path" startOffset="0%">
               GET YOUR BUSINESS ONLINE IN 72 HOURS • GET YOUR BUSINESS ONLINE IN
               72 HOURS •
